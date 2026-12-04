@@ -19,7 +19,7 @@ Want to build your own? See [RECIPE.md](RECIPE.md).
 ## Develop
 
 ```bash
-fnm use            # Node 24 (.nvmrc)
+fnm use            # Node 26 (.nvmrc)
 pnpm install
 pnpm dev           # http://localhost:4321/darkest-companion/
 pnpm test          # data + state unit tests
