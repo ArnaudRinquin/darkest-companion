@@ -14,7 +14,7 @@ A one-page reference for Darkest Dungeon players, used mid-run. Pick a region (R
 - Optional: Cloudflare Web Analytics (beacon added at the DNS/proxy level, not in the code).
 
 **Tools**
-- Node 24 (`.nvmrc`), pnpm 10 (`packageManager` in `package.json`).
+- Node 26 (`.nvmrc`), pnpm 10 (`packageManager` in `package.json`).
 - `astro` (static output, no integrations), `typescript@6` (`astro check` doesn't support TS 7 yet), `@astrojs/check`, `vitest`, `playwright-core` (smoke test with the installed Chrome, no browser download).
 - macOS + Google Chrome + `sips` for `scripts/images.sh`.
 
